@@ -1,4 +1,3 @@
-
 <h2>
   <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px" style="vertical-align: middle;" />  Hi there! I'm Omar.
 </h2>
@@ -22,8 +21,8 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/> 
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/> 
   <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora"/>
 </p>
 
@@ -82,7 +81,7 @@
 ## 📊 Problem Solving
 
 *   **LeetCode:** 509+ problems solved (278 Medium · 24 Hard)
-
+  
     ![Leetcode Stats](https://leetcard.jacoblin.cool/omar_bakr?theme=dark)
 
 *   **Codeforces:** Actively solving problems, with 82 solved [here](https://codeforces.com/profile/OMar_Bakr)

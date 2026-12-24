@@ -1,87 +1,80 @@
-<h2>
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px" style="vertical-align: middle;" />  Hi there! I'm Omar.
-</h2>
+# Omar Ayman Bakr
 
-<p align="left">
-  <a href="https://omartbakr.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-omartbakr.github.io-000000?style=flat-square" alt="Portfolio"/></a>
-  <a href="https://omartbakr.github.io/Omar_Bakr_Resume.pdf"><img src="https://img.shields.io/badge/📄_Resume-Download-4B0082?style=flat-square" alt="Resume"/></a>
-  <a href="https://www.linkedin.com/in/omarrbakr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+**AI / LLM Engineer** · Cairo, Egypt · open to remote and relocation
 
-## 🚀 About Me
-* Machine Learning Engineer with a focus on **Computer Vision** and **Deep Learning** 👁️🧠
-* Solid foundation in Python 🐍 , C/C++ and SQL.
-* Passionate about Linear Algebra, Probability & Statistics – always learning! 🤓📚📐📊📈
-* I enjoy building algorithms from scratch to understand their core — check out my [ML Deep Dive](https://github.com/omarTBakr/ML-Deep-Dive).
-* 🌐 **Visit my portfolio: [omartbakr.github.io](https://omartbakr.github.io)**
+I build agentic LLM systems that cite their sources and are tested before they ship.
 
-## 🛠️ Skills
+**[Website](https://omartbakr.github.io)** · **[Resume](https://omartbakr.github.io/Omar_Bakr_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/omarrbakr/)** · **[Email](mailto:bakro0298@gmail.com)**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB"/> 
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/> 
-  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora"/>
-</p>
+## Projects
 
-**Databases & Tools:**
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/pgAdmin-51A2DA?style=flat-square&logo=postgresql&logoColor=white" alt="pgAdmin"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white" alt="PyCharm"/>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/omarTBakr/notebookllm-minus"><img src="https://omartbakr.github.io/img/notebookllm-3d.webp" width="100%" alt="PDF, spreadsheet, slides, picture, video and web sources flow into an open notebook; a slide deck, mind map, quiz, infographic, voice and a cited answer come out"></a>
+      <h3><a href="https://github.com/omarTBakr/notebookllm-minus">NotebookLLM-minus</a></h3>
+      <p>An open-source NotebookLM alternative. It answers questions about your PDFs, sheets and videos, and each citation opens the exact page, row or moment.</p>
+      <ul>
+        <li><b>0.944</b> Ragas faithfulness (12 questions, Llama 3.1 8B judge)</li>
+        <li><b>520 s → 79 s</b> to read 274 PDF pages</li>
+        <li><b>1,400+</b> tests gating every deploy to AWS EC2</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/omarTBakr/legal-review-agent"><img src="https://omartbakr.github.io/img/legal-review.webp" width="100%" alt="A contract page with one clause highlighted, beside the high risk the agent reported for it"></a>
+      <h3><a href="https://github.com/omarTBakr/legal-review-agent">Legal Review Agent</a></h3>
+      <p>My final internship project at D-HUB. It reads a contract, lists the risks, and quotes the clause behind each one.</p>
+      <ul>
+        <li><b>70.3%</b> of the risky passages lawyers marked are found, up from 22.6%, on 460 held-out CUAD contracts</li>
+        <li><b>99.9%</b> of quotes verified in the contract</li>
+        <li><b>1,100+</b> tests run on every push</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-**ML/DL Stack:**
-<p align="left">
-  <img src="https://img.shields.io/badge/Numpy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=seaborn&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/XGBoost%20%7C%20LightGBM-EB4C42?style=flat-square" alt="XGBoost | LightGBM"/>
-</p>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/omarTBakr/inbox-memory-agent"><img src="https://omartbakr.github.io/img/inbox-agent-3d.webp" width="100%" alt="A suggested email reply beside a phone with a Send button"></a>
+      <h4><a href="https://github.com/omarTBakr/inbox-memory-agent">Inbox Memory Agent</a></h4>
+      <p>A LangGraph agent on a local model that drafts Gmail replies and learns from your corrections. <b>Nothing is sent until you approve it.</b></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/omarTBakr/Volleyball-Group-Activity-Recognition"><img src="https://omartbakr.github.io/img/volleyball-3d.webp" width="100%" alt="Two volleyball teams on a court, labelled left spike"></a>
+      <h4><a href="https://github.com/omarTBakr/Volleyball-Group-Activity-Recognition">Volleyball Group Activity Recognition</a></h4>
+      <p>A CVPR 2016 model reproduced in PyTorch: <b>85.64% accuracy against the paper's 81.9%</b>.</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/omarTBakr/Basir"><img src="https://omartbakr.github.io/img/basir-robot.webp" width="100%" alt="The Basir robot, designed in Blender"></a>
+      <h4><a href="https://github.com/omarTBakr/Basir">Basir</a> (in progress)</h4>
+      <p>A camera that remembers where it saw your things, and guides you back to them by voice in Arabic or English.</p>
+    </td>
+  </tr>
+</table>
 
-**Mathematical Foundations:**
-<p align="left">
-  <img src="https://img.shields.io/badge/Discrete%20Math-764ABC?style=flat-square" alt="Discrete Math"/>
-  <img src="https://img.shields.io/badge/Linear%20Algebra-0072BD?style=flat-square" alt="Linear Algebra"/>
-  <img src="https://img.shields.io/badge/Multivariable%20Calculus-E94E77?style=flat-square" alt="Multivariable Calculus"/>
-  <img src="https://img.shields.io/badge/Probability-F07C28?style=flat-square" alt="Probability"/>
-  <img src="https://img.shields.io/badge/Statistics-5CB85C?style=flat-square" alt="Statistics"/>
-  <img src="https://img.shields.io/badge/Algorithms-4B0082?style=flat-square" alt="Algorithms"/>
-  <img src="https://img.shields.io/badge/Optimization-D9534F?style=flat-square" alt="Optimization"/>
-</p>
+**Data science**
 
-## 🏆 Projects
+- [Credit Card Fraud Detection](https://github.com/omarTBakr/ML-Projects/tree/main/Credit%20Card%20Fraud%20Detection): F1 0.89 with XGBoost on 285K transactions, under 0.2% of them fraud.
+- [NYC Taxi Trip Duration](https://github.com/omarTBakr/ML-Projects/tree/main/New%20York%20City%20Taxi%20Trip%20Duration): R² 71.6% on 224,734 held-out trips, from 55 engineered features.
+- [Tech Job Market Analysis](https://github.com/omarTBakr/Tech-job-market-analysis-using-PostgreSQL): 700,000+ job postings from five countries, analyzed in PostgreSQL.
 
-*   **[Volleyball Group Activity Recognition](https://github.com/omarTBakr/Volleyball-Group-Activity-Recognition)** 🏐 *(In Progress)*
-    *   Reproducing the CVPR 2016 hierarchical group-activity recognition pipeline on the Volleyball Dataset (55 videos, 4,830 clips, 8 group activities) across 8 progressively complex baselines.
-    *   *Tech:* PyTorch, ResNet-50, LSTM, Hydra, TensorBoard, LMDB, Multi-GPU training.
+## Skills
 
-*   **[Credit Card Fraud Detection](https://github.com/omarTBakr/ML-Projects/tree/main/Credit%20Card%20Fraud%20Detection)** 💳
-    *   Tackled extreme class imbalance (&lt; 0.2% fraud rate) by benchmarking 11 ML models, including a custom Focal Loss implemented in PyTorch from mathematical foundations.
-    *   *Tech:* PyTorch, XGBoost, LightGBM, CatBoost, Scikit-learn.
+<table>
+  <tr><td><b>AI &amp; LLMs</b></td><td>RAG, AI agents, tool calling, prompt engineering, guardrails, embeddings, vector databases, LLM evaluation (Ragas, LLM-as-judge), LangChain, LangGraph, Hugging Face</td></tr>
+  <tr><td><b>Backend</b></td><td>Python, SQL, FastAPI, PostgreSQL, Celery, RabbitMQ, Temporal, pytest</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Docker, AWS (EC2, S3), GitHub Actions, Prometheus, Grafana</td></tr>
+  <tr><td><b>Machine learning</b></td><td>PyTorch, Scikit-learn, XGBoost, computer vision, fine-tuning</td></tr>
+</table>
 
-*   **[New York Taxi Trip Duration](https://github.com/omarTBakr/ML-Projects/tree/main/New%20York%20City%20Taxi%20Trip%20Duration)** 🚕
-    *   Comprehensive feature engineering project to predict taxi trip durations.
-    *   *Tech:* Python, Pandas, Scikit-learn, OSRM, Docker, Folium.
+## Problem solving
 
-*   **[Tech Job Market Analysis](https://github.com/omarTBakr/Tech-job-market-analysis-using-PostgreSQL)** 📊
-    *   SQL analysis of 700,000+ job postings exploring market trends for tech roles across countries.
-    *   *Tech:* PostgreSQL, pgAdmin, Python.
+500+ problems on [LeetCode](https://leetcode.com/u/omar_bakr/), and some on [Codeforces](https://codeforces.com/profile/OMar_Bakr).
 
-## 📊 Problem Solving
-
-*   **LeetCode:** 509+ problems solved (278 Medium · 24 Hard)
-  
-    ![Leetcode Stats](https://leetcard.jacoblin.cool/omar_bakr?theme=dark)
-
-*   **Codeforces:** Actively solving problems, with 82 solved [here](https://codeforces.com/profile/OMar_Bakr)
+<a href="https://leetcode.com/u/omar_bakr/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/omar_bakr?theme=dark&amp;animation=false">
+    <img src="https://leetcard.jacoblin.cool/omar_bakr?theme=light&amp;animation=false" alt="LeetCode statistics">
+  </picture>
+</a>

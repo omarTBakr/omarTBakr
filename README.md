@@ -15,7 +15,7 @@ I build agentic LLM systems that cite their sources and are tested before they s
       <h3><a href="https://github.com/omarTBakr/notebookllm-minus">NotebookLLM-minus</a></h3>
       <p>An open-source NotebookLM alternative. It answers questions about your PDFs, sheets and videos, and each citation opens the exact page, row or moment.</p>
       <ul>
-        <li><b>0.944</b> Ragas faithfulness (12 questions, Llama 3.1 8B judge)</li>
+        <li><b>50% / 61%</b> right on MMLongBench-Doc / FinanceBench (985 questions, Claude Haiku 5.5)</li>
         <li><b>520 s → 79 s</b> to read 274 PDF pages</li>
         <li><b>1,400+</b> tests gating every deploy to AWS EC2</li>
       </ul>

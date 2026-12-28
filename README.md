@@ -43,7 +43,7 @@ I build agentic LLM systems that cite their sources and are tested before they s
     <td width="33%" valign="top">
       <a href="https://github.com/omarTBakr/Volleyball-Group-Activity-Recognition"><img src="https://omartbakr.github.io/img/volleyball-3d.webp" width="100%" alt="Two volleyball teams on a court, labelled left spike"></a>
       <h4><a href="https://github.com/omarTBakr/Volleyball-Group-Activity-Recognition">Volleyball Group Activity Recognition</a></h4>
-      <p>A CVPR 2016 model reproduced in PyTorch: <b>85.64% accuracy against the paper's 81.9%</b>.</p>
+      <p>A CVPR 2016 model reproduced in PyTorch, with player attention added: <b>88.3% accuracy (best run) against the paper's 81.9%</b>.</p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/omarTBakr/Basir"><img src="https://omartbakr.github.io/img/basir-robot.webp" width="100%" alt="The Basir robot, designed in Blender"></a>
